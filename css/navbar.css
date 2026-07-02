@@ -1,0 +1,84 @@
+[7:31 pm, 18/06/2026] Joetech: *{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial, sans-serif;
+}
+
+.navbar{
+width:100%;
+background:#0d1117;
+padding:15px 8%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+position:fixed;
+top:0;
+left:0;
+z-index:1000;
+}
+
+.logo{
+color:#00d084;
+font-size:24px;
+font-weight:bold;
+text-decoration:none;
+}
+
+.nav-links{
+display:flex;
+gap:25px;
+list-style:none;
+}
+
+.nav-links a{
+color:white;
+text-decoration:none;
+font-size:16px;
+transition:.3s;
+}
+
+.nav-links a:hover{
+color:#00d084;
+}
+
+.auth-btn{
+padding:10px 20px;
+background:#00d084;
+color:white;
+border-radius:6px;
+text-decoration:none;
+}
+
+.menu-btn{
+display:none;
+font-size:28px;
+color:white;
+cursor:pointer;
+}
+[7:32 pm, 18/06/2026] Joetech: @media(max-width:768px){
+
+.menu-btn{
+display:block;
+}
+
+.nav-links{
+position:absolute;
+top:70px;
+left:-100%;
+width:100%;
+background:#0d1117;
+flex-direction:column;
+padding:20px;
+transition:.4s;
+}
+
+.nav-links.active{
+left:0;
+}
+
+.auth-btn{
+display:none;
+}
+
+}

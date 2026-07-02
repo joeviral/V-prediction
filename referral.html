@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Referral Program</title>
+
+<link rel="stylesheet" href="css/dashboard.css">
+<link rel="stylesheet" href="css/referral.css">
+
+</head>
+
+<body>
+
+<div class="dashboard">
+
+    <!-- Sidebar -->
+
+    <aside class="sidebar">
+
+        <div class="logo">
+            VSignal
+        </div>
+
+        <ul class="menu">
+
+            <li><a href="dashboard.html">Dashboard</a></li>
+
+            <li><a href="upload.html">Upload Match</a></li>
+
+            <li><a href="history.html">History</a></li>
+
+            <li><a href="referral.html">Referrals</a></li>
+
+            <li><a href="pricing.html">Upgrade Plan</a></li>
+
+            <li><a href="login.html">Logout</a></li>
+
+        </ul>
+
+    </aside>
+
+    <!-- Main -->
+
+    <main class="main-content">
+
+        <h2 class="page-title">
+            Referral Program
+        </h2>
+
+        <!-- Stats -->
+
+        <div class="referral-stats">
+
+            <div class="stat-card">
+
+                <h4>Total Referrals</h4>
+
+                <h2 id="totalReferrals">0</h2>
+
+            </div>
+
+            <div class="stat-card">
+
+                <h4>Total Earnings</h4>
+
+                <h2 id="totalEarnings">₦0</h2>
+
+            </div>
+
+            <div class="stat-card">
+
+                <h4>Pending Bonus</h4>
+
+                <h2 id="pendingBonus">₦0</h2>
+
+            </div>
+
+        </div>
+
+        <!-- Referral Link -->
+
+        <div class="referral-card">
+
+            <h3>Your Referral Link</h3>
+
+            <div class="link-box">
+
+                <input
+                type="text"
+                id="referralLink"
+                value=""
+                readonly>
+
+                <button id="copyBtn">
+                    Copy
+                </button>
+
+            </div>
+
+        </div>
+
+        <!-- Referral History -->
+
+        <div class="history-card">
+
+            <h3>
+                Referral History
+            </h3>
+
+            <table>
+
+                <thead>
+
+                    <tr>
+
+                        <th>Name</th>
+                        <th>Plan</th>
+                        <th>Commission</th>
+
+                    </tr>
+
+                </thead>
+
+                <tbody id="referralHistory">
+
+                    <tr>
+
+                        <td colspan="3">
+                            No referrals yet
+                        </td>
+
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+    </main>
+
+</div>
+
+<script type="module" src="js/referral.js"></script>
+<script type="module" src="js/auth-check.js"></script>
+
+</body>
+</html>

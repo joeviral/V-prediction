@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Dashboard</title>
+
+<link rel="stylesheet" href="css/dashboard.css">
+
+</head>
+
+<body>
+
+<div class="dashboard">
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+
+        <div class="logo">
+            VSignal
+        </div>
+
+        <ul class="menu">
+
+            <li>
+                <a href="dashboard.html">Dashboard</a>
+            </li>
+
+            <li>
+                <a href="upload.html">Upload Match</a>
+            </li>
+             <li>
+                <a href="withdraw.html">withdraw</a>
+            </li>
+
+            <li>
+                <a href="history.html">History</a>
+            </li>
+
+            <li>
+                <a href="referral.html">Referrals</a>
+            </li>
+
+            <li>
+                <a href="pricing.html">Upgrade Plan</a>
+            </li>
+
+            <li>
+                <a href="login.html" id="logoutBtn">Logout</a>
+            </li>
+
+        </ul>
+
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main-content">
+
+        <header class="topbar">
+
+            <h2 id="welcomeText">
+                welcome Back 👋
+            </h2>
+
+        </header>
+
+        <div id="notificationBox" style="display:none;">
+            <p id="notificationText"></p>
+        </div>
+
+        <!-- Cards -->
+        <section class="cards">
+
+            <div class="card">
+
+                <h3>Current Plan</h3>
+
+                <p class="big-text" id="userPlan">
+                    loading...
+                </p>
+
+            </div>
+
+            <div class="card">
+
+                <h3>Total Requests</h3>
+
+                <p class="big-text" id="totalRequests">
+                    0
+                </p>
+
+            </div>
+
+            <div class="card">
+
+                <h3>Referral Earnings</h3>
+
+                <p class="big-text" id="referralEarnings">
+                    ₦0
+                </p>
+
+            </div>
+
+            <div class="card">
+
+               <h3>Referral Code</h3> 
+               <p class="big-text" id="referralCode">
+                    loading...
+               </p>
+
+            </div>
+
+        </section>
+
+        <!-- Upload Box -->
+        <section class="upload-box">
+
+            <h3>
+                Upload Match Screenshot
+            </h3>
+
+            <p>
+                Submit your virtual game screenshot for review.
+            </p>
+
+            <a href="upload.html" class="upload-btn">
+                Upload Screenshot
+            </a>
+
+        </section>
+
+        <!-- Prediction History -->
+        <section class="history">
+
+            <h3>
+                Recent Requests
+            </h3>
+
+            <table>
+
+              <tbody id="recentRequestsTable">
+
+    <tr>
+
+        <td colspan="3">
+            No requests yet
+        </td>
+
+    </tr>
+
+</tbody>
+
+            </table>
+
+        </section>
+
+    </main>
+
+</div>
+<script type="module" src="js/dashboard.js"></script>
+<script type="module" src="js/auth-check.js"></script>
+<script type="module" src="js/logout.js"></script>
+
+
+</body>
+</html>

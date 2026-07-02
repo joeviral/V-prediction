@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport"
+content="width=device-width, initial-scale=1.0">
+
+<title>Prediction History</title>
+
+<link rel="stylesheet"
+href="css/dashboard.css">
+
+<link rel="stylesheet"
+href="css/history.css">
+
+</head>
+
+<body>
+
+<div class="dashboard">
+
+    <!-- Sidebar -->
+
+    <aside class="sidebar">
+
+        <div class="logo">
+            VSignal
+        </div>
+
+        <ul class="menu">
+
+            <li>
+                <a href="dashboard.html">
+                    Dashboard
+                </a>
+            </li>
+
+            <li>
+                <a href="upload.html">
+                    Upload Match
+                </a>
+            </li>
+
+            <li>
+                <a href="history.html">
+                    History
+                </a>
+            </li>
+
+            <li>
+                <a href="referral.html">
+                    Referrals
+                </a>
+            </li>
+
+            <li>
+                <a href="pricing.html">
+                    Upgrade Plan
+                </a>
+            </li>
+
+            <li>
+                <a href="login.html">
+                    Logout
+                </a>
+            </li>
+
+        </ul>
+
+    </aside>
+
+    <!-- Main -->
+
+    <main class="main-content">
+
+        <h2 class="page-title">
+            Prediction History
+        </h2>
+
+        <!-- Search -->
+
+        <div class="history-controls">
+
+            <input
+            type="text"
+            placeholder="Search match...">
+
+            <select>
+
+                <option>
+                    All Results
+                </option>
+
+                <option>
+                    Won
+                </option>
+
+                <option>
+                    Lost
+                </option>
+
+                <option>
+                    Pending
+                </option>
+
+            </select>
+
+        </div>
+
+        <!-- Table -->
+
+        <div class="table-container">
+
+            <table>
+
+                <thead>
+
+                    <tr>
+
+                        <th>Date</th>
+                        <th>Match</th>
+                        <th>Signal</th>
+                        <th>Status</th>
+
+                    </tr>
+
+                </thead>
+
+                
+                <tbody id="historyTable">
+                    <tr>
+                        <td colspan="4">
+                            loading...
+                        </td>
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+        <!-- Pagination -->
+
+        <div class="pagination">
+
+            <button>
+                Previous
+            </button>
+
+            <button class="active-page">
+                1
+            </button>
+
+            <button>
+                2
+            </button>
+
+            <button>
+                3
+            </button>
+
+            <button>
+                Next
+            </button>
+
+        </div>
+
+    </main>
+
+</div>
+<script type="module" src="js/history.js"></script>
+<script type="module" src="js/auth-check.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Upload Match</title>
+
+<link rel="stylesheet" href="css/dashboard.css">
+<link rel="stylesheet" href="css/upload.css">
+
+</head>
+
+<body>
+
+<div class="dashboard">
+
+    <!-- Sidebar -->
+
+    <aside class="sidebar">
+
+        <div class="logo">
+            VSignal
+        </div>
+
+        <ul class="menu">
+
+            <li><a href="dashboard.html">Dashboard</a></li>
+
+            <li><a href="upload.html">Upload Match</a></li>
+
+            <li><a href="history.html">History</a></li>
+
+            <li><a href="referral.html">Referrals</a></li>
+
+            <li><a href="pricing.html">Upgrade Plan</a></li>
+
+            <li><a href="login.html">Logout</a></li>
+
+        </ul>
+
+    </aside>
+
+    <!-- Main Content -->
+
+    <main class="main-content">
+
+    <h2 class="page-title">
+        Submit Prediction Request
+    </h2>
+
+    <div id="planMessage"></div>
+
+    <div class="upload-card">
+
+        <form id="requestForm">
+
+            <div class="form-group">
+
+                <label>
+                    Match Name
+                </label>
+
+                <input
+                type="text"
+                id="matchName"
+                placeholder="Example: Arsenal vs Chelsea"
+                required>
+
+            </div>
+
+            <div class="form-group">
+
+                <label>
+                    League
+                </label>
+
+                <input
+                type="text"
+                id="league"
+                placeholder="Example: EPL"
+                required>
+
+            </div>
+
+            <div class="form-group">
+
+                <label>
+                    Odds
+                </label>
+
+                <input
+                type="text"
+                id="odds"
+                placeholder="Example: 1.85"
+                required>
+
+            </div>
+
+            <div class="form-group">
+
+                <label>
+                    Notes
+                </label>
+
+                <textarea
+                id="notes"
+                rows="4"
+                placeholder="Additional information..."></textarea>
+
+            </div>
+
+            <button
+            type="submit"
+            class="submit-btn">
+
+                Submit Request
+
+            </button>
+
+        </form>
+
+    </div>
+
+</main>
+
+</div>
+
+<script type="module" src="js/request.js"></script>
+<script type="module" src="js/auth-check.js"></script>
+
+</body>
+</html>

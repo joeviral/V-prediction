@@ -1,0 +1,145 @@
+.page-title{
+margin-bottom:25px;
+}
+
+/* Controls */
+
+.history-controls{
+display:flex;
+gap:15px;
+margin-bottom:25px;
+flex-wrap:wrap;
+}
+
+.history-controls input,
+.history-controls select{
+
+padding:12px;
+border:none;
+outline:none;
+border-radius:8px;
+
+background:#1f2937;
+color:white;
+}
+
+.history-controls input{
+flex:1;
+min-width:250px;
+}
+
+/* Table */
+
+.table-container{
+
+background:#1f2937;
+
+border-radius:15px;
+
+overflow-x:auto;
+}
+
+table{
+width:100%;
+border-collapse:collapse;
+}
+
+th,
+td{
+
+padding:16px;
+
+text-align:left;
+
+border-bottom:1px solid rgba(255,255,255,.1);
+}
+
+th{
+background:#111827;
+}
+
+/* Status */
+
+.status{
+
+padding:6px 12px;
+
+border-radius:20px;
+
+font-size:14px;
+
+font-weight:600;
+}
+
+.win{
+background:rgba(0,208,132,.15);
+color:#00d084;
+}
+
+.lost{
+background:rgba(255,0,0,.15);
+color:#ff4d4d;
+}
+
+.pending{
+background:rgba(255,165,0,.15);
+color:orange;
+}
+
+/* Pagination */
+
+.pagination{
+
+display:flex;
+
+justify-content:center;
+
+gap:10px;
+
+margin-top:25px;
+
+flex-wrap:wrap;
+}
+
+.pagination button{
+
+padding:10px 15px;
+
+border:none;
+
+border-radius:8px;
+
+cursor:pointer;
+
+background:#1f2937;
+
+color:white;
+}
+
+.active-page{
+
+background:#00d084 !important;
+}
+
+@media(max-width:768px){
+
+.history-controls{
+flex-direction:column;
+}
+
+.history-controls input,
+.history-controls select{
+width:100%;
+}
+
+th,
+td{
+font-size:14px;
+padding:12px;
+}
+
+.pagination{
+justify-content:center;
+}
+
+}

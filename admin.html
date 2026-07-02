@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Admin Dashboard</title>
+
+<link rel="stylesheet" href="css/admin.css">
+
+</head>
+
+<body>
+
+<div class="admin-container">
+
+    <!-- Sidebar -->
+
+    <aside class="admin-sidebar">
+
+        <div class="admin-logo">
+            Admin Panel
+        </div>
+
+        <ul>
+
+            <li><a href="#">Dashboard</a></li>
+
+            <li><a href="#">Users</a></li>
+
+            <li><a href="#">Requests</a></li>
+
+            <li><a href="#">Subscriptions</a></li>
+
+            <li><a href="#">Referrals</a></li>
+
+            <li><a href="#">Settings</a></li>
+
+            <li><a href="login.html" id="logoutBtn">Logout</a></li>
+
+        </ul>
+
+    </aside>
+
+    <!-- Main Content -->
+
+    <main class="admin-main">
+
+        <div class="admin-header">
+
+            <h1>
+                Dashboard Overview
+            </h1>
+
+        </div>
+
+        <!-- Stats -->
+
+        <div class="stats-grid">
+
+            <div class="stat-box">
+                <h3>Total Users</h3>
+                <h2 id="totalUsers">0</h2>
+            </div>
+
+            <div class="stat-box">
+                <h3>Pending Requests</h3>
+                <h2 id="pendingRequests">0</h2>
+            </div>
+
+            <div class="stat-box">
+                <h3>VIP Members</h3>
+                <h2 id="vipMembers">0</h2>
+            </div>
+
+            <div class="stat-box">
+                <h3>Revenue</h3>
+                <h2 id="totalRevenue">₦0</h2>
+            </div>
+
+        </div>
+
+        <!-- Recent Requests -->
+
+        <div class="request-table">
+
+            <h2>
+                Recent Requests
+            </h2>
+
+            <table>
+
+                <thead>
+
+                    <tr>
+
+                        <th>User</th>
+                        <th>Match</th>
+                        <th>Status</th>
+                        <th>Action</th>
+
+                    </tr>
+
+                </thead>
+
+                <tbody id="requestTable">
+                    <tr>
+                        <th colspan="4">
+                            loading...
+                        </th>
+                    </tr>
+                </tbody>
+
+                    
+
+            </table>
+
+        </div>
+
+        <!-- Payments Management -->
+
+<div class="request-table">
+
+    <h2>
+        Pending Payments
+    </h2>
+
+    <table>
+
+        <thead>
+
+            <tr>
+
+                <th>Name</th>
+                <th>Plan</th>
+                <th>Amount</th>
+                <th>Status</th>
+                <th>Action</th>
+
+            </tr>
+
+        </thead>
+
+        <tbody id="paymentsTable">
+
+            <tr>
+
+                <td colspan="5">
+                    Loading...
+                </td>
+
+            </tr>
+
+        </tbody>
+
+    </table>
+
+</div>
+
+        <div id="reviewModal"
+style="display:none;">
+
+    <h3>Review Request</h3>
+
+    <input
+    type="text"
+    id="predictionInput"
+    placeholder="Enter Prediction">
+
+    <select id="statusInput">
+
+        <option value="Pending">
+            Pending
+        </option>
+
+        <option value="Won">
+            Won
+        </option>
+
+        <option value="Lost">
+            Lost
+        </option>
+
+    </select>
+
+    <button id="saveReviewBtn">
+
+        Save
+
+    </button>
+
+</div>
+
+<div class="request-table">
+
+    <h2>
+        User Management
+    </h2>
+
+    <table>
+
+        <thead>z
+
+            <tr>
+
+                <th>Name</th>
+                <th>Plan</th>
+                <th>Requests</th>
+                <th>Action</th>
+
+            </tr>
+
+        </thead>
+
+        <tbody id="usersTable">
+
+            <tr>
+
+                <td colspan="4">
+                    Loading...
+                </td>
+
+            </tr>
+
+        </tbody>
+
+    </table>
+
+</div>
+
+<!-- User Management Modal -->
+
+<div id="userModal" style="display:none;">
+
+    <h3>
+        Manage User
+    </h3>
+
+    <p id="userInfo"></p>
+
+    <select id="planSelect">
+
+        <option value="Free">Free</option>
+
+        <option value="Starter">Starter</option>
+
+        <option value="VIP">VIP</option>
+
+    </select>
+
+    <select id="uploadAccess">
+
+        <option value="true">
+            Enable Upload
+        </option>
+
+        <option value="false">
+            Disable Upload
+        </option>
+
+    </select>
+
+    <input
+    type="text"
+    id="notificationInput"
+    placeholder="Notification">
+
+    <button id="saveUserBtn">
+
+        Save Changes
+
+    </button>
+
+    <button onclick="
+      document.getElementById('userModal').style.display='none'
+    ">
+      Close
+    </button>
+
+</div>
+    </main>
+
+</div>
+
+<!-- Payment Review Modal -->
+
+<div id="paymentModal" style="display:none;" class="modal">
+
+<div class="modal-content">
+
+<h2>Payment Review</h2>
+
+<p>
+
+<strong>Name:</strong>
+
+<span id="paymentUser"></span>
+
+</p>
+
+<p>
+
+<strong>Plan:</strong>
+
+<span id="paymentPlan"></span>
+
+</p>
+
+<p>
+
+<strong>Amount:</strong>
+
+₦<span id="paymentAmount"></span>
+
+</p>
+
+<img
+id="paymentProof"
+src=""
+alt="Payment Proof"
+style="
+width:100%;
+max-height:400px;
+object-fit:contain;
+border-radius:8px;
+margin:15px 0;
+border:1px solid #ddd;
+">
+
+<div
+style="
+display:flex;
+gap:10px;
+justify-content:center;
+">
+
+<button
+class="action-btn"
+id="approvePaymentBtn">
+
+Approve
+
+</button>
+
+<button
+class="action-btn"
+id="rejectPaymentBtn">
+
+Reject
+
+</button>
+
+<button
+class="action-btn"
+onclick="
+document.getElementById('paymentModal').style.display='none'
+">
+
+Close
+
+</button>
+
+</div>
+
+</div>
+
+</div>
+
+<script type="module" src="js/admin.js"></script>
+<script type="module" src="js/logout-admin.js"></script>
+
+</body>
+</html>

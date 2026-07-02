@@ -1,0 +1,90 @@
+.page-title{
+margin-bottom:25px;
+}
+
+.upload-card{
+background:#1f2937;
+padding:30px;
+border-radius:15px;
+max-width:700px;
+}
+
+.form-group{
+margin-bottom:20px;
+}
+
+.form-group label{
+display:block;
+margin-bottom:8px;
+font-weight:600;
+}
+
+.form-group input{
+width:100%;
+padding:14px;
+border:none;
+outline:none;
+border-radius:8px;
+background:#111827;
+color:white;
+}
+
+.preview-box{
+margin-top:20px;
+width:100%;
+height:300px;
+border:2px dashed rgba(255,255,255,.2);
+border-radius:12px;
+overflow:hidden;
+display:flex;
+justify-content:center;
+align-items:center;
+}
+
+.preview-box img{
+width:100%;
+height:100%;
+object-fit:contain;
+display:none;
+}
+
+.submit-btn{
+margin-top:20px;
+padding:14px 25px;
+background:#00d084;
+border:none;
+border-radius:8px;
+color:white;
+cursor:pointer;
+font-size:16px;
+}
+
+.submit-btn:hover{
+opacity:.9;
+}
+
+.plan-warning{
+    background:#fff3cd;
+    color:#856404;
+    padding:15px;
+    border-radius:10px;
+    margin-bottom:20px;
+    font-weight:600;
+    text-align:center;
+}
+
+@media(max-width:768px){
+
+.upload-card{
+padding:20px;
+}
+
+.preview-box{
+height:220px;
+}
+
+.submit-btn{
+width:100%;
+}
+
+}

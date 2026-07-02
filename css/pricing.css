@@ -1,0 +1,110 @@
+.pricing-section{
+padding:120px 8% 80px;
+background:#161b22;
+min-height:100vh;
+text-align:center;
+color:white;
+}
+
+.pricing-section h1{
+font-size:50px;
+margin-bottom:10px;
+}
+
+.pricing-subtitle{
+color:#bdbdbd;
+margin-bottom:50px;
+}
+
+.pricing-container{
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:30px;
+max-width:1200px;
+margin:auto;
+}
+
+.plan-card{
+background:#1f2937;
+padding:40px 25px;
+border-radius:15px;
+position:relative;
+transition:.3s;
+}
+
+.plan-card:hover{
+transform:translateY(-10px);
+}
+
+.price{
+font-size:40px;
+font-weight:bold;
+margin:25px 0;
+color:#00d084;
+}
+
+.price span{
+font-size:15px;
+color:#bdbdbd;
+}
+
+.plan-card ul{
+list-style:none;
+margin:25px 0;
+}
+
+.plan-card ul li{
+padding:12px 0;
+border-bottom:1px solid rgba(255,255,255,.1);
+}
+
+.plan-btn{
+display:block;
+background:#00d084;
+padding:14px;
+border-radius:8px;
+text-decoration:none;
+color:white;
+margin-top:25px;
+}
+
+.featured{
+border:2px solid #00d084;
+transform:scale(1.05);
+}
+
+.badge{
+position:absolute;
+top:-12px;
+right:20px;
+background:#00d084;
+padding:6px 12px;
+border-radius:20px;
+font-size:12px;
+font-weight:bold;
+}
+
+@media(max-width:991px){
+
+.pricing-container{
+grid-template-columns:1fr;
+max-width:500px;
+}
+
+.featured{
+transform:none;
+}
+
+}
+
+@media(max-width:768px){
+
+.pricing-section h1{
+font-size:35px;
+}
+
+.price{
+font-size:32px;
+}
+
+}
